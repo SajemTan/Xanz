@@ -446,6 +446,11 @@ sjj:
   passive:
     - be set on fire
     - be lit
+  perfective:
+    - date: 2026-06-16
+    - be burned
+    - SVC:
+      - bitterly
 jps:
   date: 2020-12-28
   head: wash
@@ -749,6 +754,7 @@ dzb:
   stative:
     - be similar
     - be alike
+    - be like this (intransitive)
   causative:
     - compare
 alem:
@@ -983,6 +989,12 @@ ktd:
         - uses away-nom and towards-nom cases for prior state and result state
   instrument:
     - mathematical operator or operation
+  stative:
+    - date: 2026-06-16
+    - be different
+    - be distinct
+    - participle:
+      - the other one
 ugi:
   head: also
   root: false
@@ -1912,6 +1924,9 @@ tkt:
     - season
   instrument:
     - seasoning
+  patient:
+    - date: 2026-06-15
+    - flavor
 bgs:
   date: 2026-04-26
   head: hand on
@@ -1939,3 +1954,51 @@ spg:
   date: 2026-04-26
   active:
     - translate
+lxz:
+  head: die
+  date: 2026-06-16
+  causative:
+    - kill
+  passive:
+    - die
+  middle:
+    - participle:
+      - song-snail
+      - snail
+      - note:
+        - see Sajem Tan "slolxyc"
+        - strictly speaking, this refers to a snail-like creature which is born with a melody and then spends its entire life gathering the materials necessary to appropriately perform that melody; snails in general are named by analogy
+dxl:
+  head: possible
+  date: 2026-06-16
+  causative:
+    - enable
+    - make possible
+  perfective:
+    - be possible
+    - be able to
+  passive:
+    - note:
+      - similar to perfective, but less certain
+    - SVC:
+      - maybe
+      - perhaps
+wds:
+  head: example
+  date: 2026-06-16
+  active:
+    - exemplify
+    - be an instance of
+  causative:
+    - present as an example
+glp:
+  head: important
+  date: 2026-06-16
+  stative:
+    - be large
+    - be big
+    - be important
+  active:
+    - grow
+    - enlarge
+    - expand
