@@ -501,6 +501,11 @@ kgj:
     - date: 2024-12-10
     - restart
     - renew
+  agentive:
+    - date: 2026-12-03
+    - dawn
+    - sunrise
+    - early morning
 lbd:
   date: 2021-12-01
   head: stick, adhere
@@ -2002,3 +2007,90 @@ glp:
     - grow
     - enlarge
     - expand
+sjth:
+  date: 2026-12-01
+  head: gather
+  causative:
+    - gather
+    - convene
+  middle:
+    - gather together
+    - congregate
+  witnessive:
+    - participle:
+      - evening
+sbk:
+  date: 2026-12-02
+  head: rain
+  agentive:
+    - cloud
+  active:
+    - rain
+  patient:
+    - raindrop
+xwt:
+  date: 2026-12-04
+  head: long
+  causative:
+    - expand
+  stative:
+    - long
+    - lengthy
+    - extended
+    - large, particularly in a single dimension
+  witnessive:
+    - measure
+dtf:
+  date: 2026-12-05
+  head: metal
+  causative:
+    - work metal
+    - work as a blacksmith
+  instrument:
+    - metal
+tgs:
+  date: 2026-12-06
+  head: 'true'
+  agentive:
+    - truth
+  stative:
+    - be true
+btl:
+  date: 2026-12-07
+  head: sneeze
+  passive:
+    - sneeze
+ttk:
+  date: 2026-12-08
+  head: own
+  agentive:
+    - owner
+  passive:
+    - belong
+  patient:
+    - property
+  stative:
+    - own
+lgl:
+  date: 2026-12-09
+  head: stop
+  causative:
+    - stop
+    - cause to cease
+  stative:
+    - stop
+    - end
+    - cease
+    - note:
+      - action ceased is participle in away-nom
+jpl:
+  date: 2026-12-10
+  head: home
+  agentive:
+    - family
+  patient:
+    - house
+    - home
+  stative:
+    - live in
+    - inhabit
