@@ -2094,3 +2094,78 @@ jpl:
   stative:
     - live in
     - inhabit
+bdt:
+  date: 2026-12-11
+  head: youth
+  agentive:
+    - young man (unmarried adult)
+lwx:
+  date: 2026-12-12
+  head: fortune
+  agentive:
+    - fortune
+    - inheritance
+    - family wealth
+  patient:
+    - dowry
+lgth:
+  date: 2026-12-13
+  head: daughter
+  patient:
+    - daughter
+bdk:
+  date: 2026-12-14
+  head: grab
+  instrument:
+    - finger
+  active:
+    - grab
+    - hold
+    - participle:
+      - hand
+  intensive:
+    - participle:
+      - claw
+pxs:
+  date: 2026-12-15
+  head: discuss
+  active:
+    - discuss
+    - converse
+  middle:
+    - chat
+  passive:
+    - be the subject of discussion
+    - note:
+      - modifier 'si lepáxes' or 'si gypáxes' is the typical means of expressing 'the one in question' or 'such a'
+  patient:
+    - subject
+    - topic
+    - matter
+"'ts":
+  date: 2026-12-16
+  head: sweet
+  agentive:
+    - sugarcane
+  instrument:
+    - sugar
+  stative:
+    - be sweet
+jwf:
+  date: 2026-12-17
+  head: justice
+  active:
+    - behave justly
+    - act properly
+  instrument:
+    - justice
+    - (natural) law
+  stative:
+    - be just
+    - SVC:
+      - justly
+      - rightfully
+fith:
+  date: 2026-12-18
+  head: or
+  root: false

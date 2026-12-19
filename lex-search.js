@@ -274,28 +274,35 @@ function makeBox(conj, blob, prev) {
     return ret;
 }
 function makeRow(blob) {
-    let retel = document.createElement('tr');
-    let prev = [];
-    if (blob.hasOwnProperty('root')) {
-        let stem = blob.root.join('-');
-	retel.appendChild(mkel('td', `<b>${stem}</b><br/>${blob.gloss}`));
-        retel.setAttribute('data-word', stem + ' ' + blob.root.join(''));
-        prev.push(["root", blob.root]);
-    } else {
-	retel.appendChild(mkel('td', `<b>${blob.stem}</b><br/>${blob.gloss}`));
-	retel.setAttribute('data-word', blob.stem);
-	prev.push(['stem', blob.stem]);
-    }
-    retel.setAttribute('data-json', escape(JSON.stringify(blob)));
-    let td = document.createElement('td');
-    retel.appendChild(td);
-    td.append(...Object.entries(blob.conj).map(
-	([k, v]) => makeBox(k, v, prev)));
-    if (blob.note.length) {
-        td.appendChild(mkel('b', 'Notes:'));
-        td.appendChild(makeList([blob.note]));
-    }
-    return retel;
+  let retel = document.createElement('tr');
+  let prev = [];
+  if (blob.hasOwnProperty('root')) {
+    let stem = blob.root.join('-');
+    retel.appendChild(mkel('td', `<b>${stem}</b><br/>${blob.gloss}`));
+    retel.setAttribute('data-word', stem + ' ' + blob.root.join(''));
+    prev.push(["root", blob.root]);
+  } else {
+	  retel.appendChild(mkel('td', `<b>${blob.stem}</b><br/>${blob.gloss}`));
+	  retel.setAttribute('data-word', blob.stem);
+	  prev.push(['stem', blob.stem]);
+  }
+  retel.setAttribute('data-json', escape(JSON.stringify(blob)));
+  let td = document.createElement('td');
+  retel.appendChild(td);
+  if (!Array.from(Object.entries(blob.conj)).length) {
+    blob.conj.form = {
+      form: blob.stem,
+      gloss: [blob.gloss],
+      note: [],
+    };
+  }
+  td.append(...Object.entries(blob.conj).map(
+	  ([k, v]) => makeBox(k, v, prev)));
+  if (blob.note.length) {
+    td.appendChild(mkel('b', 'Notes:'));
+    td.appendChild(makeList([blob.note]));
+  }
+  return retel;
 }
 function setup() {
     let defs = document.getElementById('defs');
