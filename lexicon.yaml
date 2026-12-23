@@ -655,6 +655,13 @@ gzj:
   intensive:
     - participle:
       - dry air
+  active:
+    - date: 2026-12-19
+    - blow
+  agentive:
+    - date: 2026-12-19
+    - wind
+    - breeze
 tzb:
   head: down
   date: 2021-12-07
@@ -1316,7 +1323,7 @@ dll:
       - ordinal
       - date: 2025-04-08
       - note:
-        - appears with genitive numeral, e.g. "dállen bagili" = "second"
+        - appears with genitive numeral, e.g. "dállen bagili" = "fourth"
   causative:
     - date: 2024-12-19
     - put
@@ -2169,3 +2176,33 @@ fith:
   date: 2026-12-18
   head: or
   root: false
+swd:
+  date: 2026-12-20
+  head: shape
+  causative:
+    - arrange
+  instrument:
+    - shape
+  stative:
+    - be arrayed
+xbs:
+  date: 2026-12-21
+  head: spin
+  active:
+    - spin
+  instrument:
+    - spindle
+  patient:
+    - yarn
+    - thread
+"'bt":
+  date: 2026-12-22
+  head: mother
+  agentive:
+    - mother
+    - mom
+  active:
+    - care for
+    - mother
+  stative:
+    - nurse
